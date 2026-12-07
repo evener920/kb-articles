@@ -39,7 +39,7 @@ https://github.com/yannicschuller/flowplan
 ### 在线体验
 Flowplan 官方提供了一个在线演示环境：
 https://app.flowplan.org/demo 
-![](assets/42efeb00ed7281b9-9.png)
+![](assets/42efeb00ed7281b9-10.png)
 ### 本地部署
 Flowplan 支持单容器运行，底层使用 SQLite，执行以下 Docker 命令即可快速进行快速部署：
 ```
@@ -53,8 +53,8 @@ docker run -d \
 http://localhost:3000 
 Flowplan 桌面和移动客户端下载地址如下：
 https://flowplan.org/download 
-![](assets/42efeb00ed7281b9-10.png)
-选择对应操作系统文件进行下载，安装完成之后运行 Flowplan.exe（Windows）：
 ![](assets/42efeb00ed7281b9-11.png)
+选择对应操作系统文件进行下载，安装完成之后运行 Flowplan.exe（Windows）：
+
 首次登录需要设置 Flowplan 实例地址，或者可以使用官方服务。
 参考文档：https://docs.flowplan.org/en
