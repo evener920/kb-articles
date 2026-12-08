@@ -28,15 +28,15 @@ Inkwell 采用 Rust + Tauri v2 框架开发，不开放源代码，但是可以�
 - • **打字机模式**：Inkwell 内置打字机模式，通过自动保持当前编辑行位于屏幕中央区域，让光标始终处于最舒适的视觉焦点位置。
 - • **图片与媒体支持**：提供便捷的图片与媒体处理能力，支持通过剪贴板直接粘贴图片、拖拽插入图片到 Markdown 文档，以及自动处理较大的图像资源，简化了文档创作流程。
 - • **模板系统**：内置多种常用文档模板，覆盖会议记录（Meeting Notes）、日记（Daily Journal）、博客文章（Blog Post）、项目计划（Project Plan）和技术文档（Technical Document）等典型写作场景，帮助用户快速创建结构化内容。
-![](assets/42efeb00ed728130-5.png)
+![](assets/42efeb00ed728130-6.png)
 - • **导出功能（付费）**：提供面向专业文档发布场景的导出能力，支持将 Markdown 内容转换为高质量的 PDF 和 HTML 格式。
 - • **命令面板**：用户可通过快捷键快 Ctrl+K 速唤出统一的操作入口，以键盘驱动方式执行各种编辑和管理任务。
-![](assets/42efeb00ed728130-6.png)
+![](assets/42efeb00ed728130-7.png)
 - • **高性能**：相比传统基于 Electron 的 Markdown 编辑器，能够显著降低内存占用、缩小安装包体积并且提升启动速度（小于 1 s）。
 ### 下载安装
 Inkwell 官方网站提供了下载链接：
 https://inkwell.4worlds.dev/download 
-![](assets/42efeb00ed728130-7.png)
-选择对应操作系统文件进行下载，解压后直接运行 inkwell.exe（Windows）：
 ![](assets/42efeb00ed728130-8.png)
+选择对应操作系统文件进行下载，解压后直接运行 inkwell.exe（Windows）：
+
 新建文档或者打开已有 Markdown 文件/文件夹进行编辑。
