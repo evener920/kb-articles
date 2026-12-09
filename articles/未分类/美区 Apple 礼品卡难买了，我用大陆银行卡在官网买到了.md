@@ -12,7 +12,7 @@ notion: "https://www.notion.so/431feb00ed7281de8acde08f793f0093"
 > 💡 备注属性未写入，可能是备注属性名称或者类型被修改了，建议将字段类型设置为 rich_text，可以在小程序-操作-修改文章数据库页面进行调整
 > 💡 原文链接:[https://mp.weixin.qq.com/s?__biz=MzUzMjkxODc3MQ==&mid=2247484608&idx=1&sn=2331fec6f8a3007206cbc3426c461288&chksm=fb0559382baf88efc9b77b08efcdde6434181c6abe4c0544eed299e3650864977432e3f11fb3#rd](https://mp.weixin.qq.com/s?__biz=MzUzMjkxODc3MQ%3D%3D&mid=2247484608&idx=1&sn=2331fec6f8a3007206cbc3426c461288&chksm=fb0559382baf88efc9b77b08efcdde6434181c6abe4c0544eed299e3650864977432e3f11fb3#rd)
 最近美区 Apple 礼品卡变难买。我试着用大陆银行卡走 PayPal，给美区 App Store 付款，卡在了地区校验。后来用 Apple Pay 里的大陆银行卡，在 Apple 美国官网买到 100 美元电子卡，也兑换成功了。
-![](assets/431feb00ed7281de-1.png)
+![](assets/431feb00ed7281de-2.png)
 ### 礼品卡渠道变紧，我想换一条付款路
 12 月初，陆续有用户反馈，支付宝上的部分美区礼品卡渠道显示缺货，有渠道还提示 Apple 正在审核礼品卡业务。我查到的是渠道提示和用户反馈，Apple 是否发布了统一的购买政策调整，暂时没有查到公开公告。对我来说，眼前的问题很具体：美区 App Store 要用，平常买礼品卡的路不好走了。 12 月初的渠道缺货反馈 · 用户转述的渠道审核提示
 我想到的办法是，把大陆银行卡绑到现有的 PayPal，再把 PayPal 添加为美区 App Store 的付款方式。美区确实列出了 PayPal，我就从 Mac 上试了这条路。 Apple 各地区支持的付款方式
@@ -30,7 +30,7 @@ Apple 的要求是，填写的姓名和账单地址要与银行留存的信息�
 1. 填收件人和发件人资料。买给自己用，重点核对**收件人邮箱**，礼品卡会发到这里。点 **Add to Bag**，核对金额，再点 **Check Out**。
 1. 登录 Apple 账户并付款。我在 Apple Pay 里选的是大陆银行卡。付完后，Apple 网页显示 **Your order has been placed**，订单页提示电子卡通常 **1 小时内**送达。我随后在收件邮箱收到了礼品卡。
 1. 用美区 Apple 账户兑换。可以点邮件里的 **Redeem Now**，或者在 Mac App Store 左下角点姓名，再点「兑换代码」。我最后成功兑换了这张 100 美元礼品卡。 Apple 送达说明 · Apple 官方兑换步骤
-![](assets/431feb00ed7281de-2.png)
+![](assets/431feb00ed7281de-3.png)
 兑换前，确认现在登录的是准备充值的那个账户。**美国购买的礼品卡适用于美国区账户。**如果你是为了买特定 App 或订阅，也先确认它能否使用账户余额。Apple 提醒，有些购买即使余额足够，仍可能要求账户留有信用卡。 Apple 美国礼品卡条款 · Apple 余额使用说明
 如果你也遇到常用渠道缺货，可以先去 Apple 美国官网看看。我这次走通的是「大陆银行卡通过 Apple Pay 付款 → 收到美区电子礼品卡 → 兑换到美区 App Store」。看到 `PAYER_COUNTRY_NOT_ALLOWED`后，知道自己卡在的是 App Store 的 PayPal 绑定，换到官网这条路径就有了明确的方向。
-![](assets/431feb00ed7281de-3.png)
+
