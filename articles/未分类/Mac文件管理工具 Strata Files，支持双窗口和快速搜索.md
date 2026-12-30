@@ -66,7 +66,7 @@ Strata Files 不只是一个文件夹浏览器，还集成了相当丰富的文�
 另外，它还支持 Jupyter Notebook、EPUB、漫画、字幕、音视频、字体文件和部分 AI 模型文件的查看。
 按下空格键，就能快速预览选中的文件或文件夹。
 对于经常处理代码、文档、设计素材和数据文件的人来说，这种集成式预览可以减少频繁切换应用的麻烦。
-![](assets/446feb00ed728116-4.png)
+![](assets/446feb00ed728116-5.png)
 ### 五、开发者也能用它管理项目
 Strata Files 特别照顾了开发者的使用习惯。
 它可以识别 Node.js、Rust、Swift、.NET、Python、Go 等项目，并在文件列表中显示 Git 状态。
@@ -74,7 +74,7 @@ Strata Files 特别照顾了开发者的使用习惯。
 项目检查器还能识别常见开发环境，运行项目脚本，或者清理诸如 node_modules 这样的构建目录。清理操作会将文件移入废纸篓，而不是直接永久删除。
 此外，它还支持打开终端、预览代码和配置文件，以及查看压缩包和数据库。
 对于同时维护多个项目的开发者，这些功能能够减少在文件管理器、终端和代码编辑器之间来回切换的次数。
-![](assets/446feb00ed728116-5.png)
+
 ### 六、还能连接服务器和管理容器
 除了本地文件，Strata Files 也支持远程文件管理。
 它可以连接：
@@ -123,4 +123,4 @@ scripts/build.sh release --open
 **开源协议：** MIT
 **GitHub：**https://github.com/cristipufu/strata-files
 **官方网站：**https://stratafiles.app/
-![](assets/446feb00ed728116-6.png)
+
