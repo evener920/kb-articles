@@ -20,10 +20,10 @@ Your AI Travel Companion,
 Designed for Visitors to China
 专为 **来华外国旅行者 **打造的旅行神器
 ---
+![](assets/448feb00ed7281e9-3.jpeg)
 ![](assets/448feb00ed7281e9-4.jpeg)
 ![](assets/448feb00ed7281e9-5.jpeg)
 ![](assets/448feb00ed7281e9-6.jpeg)
 ![](assets/448feb00ed7281e9-7.jpeg)
-
 #外国人来华 #中国旅行攻略 #免签中国 #支付宝绑定
 #AI旅行 #ChinaTravel #VisaFreeChina #TravelTech
